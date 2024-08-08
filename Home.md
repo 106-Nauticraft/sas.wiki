@@ -1,4 +1,4 @@
-SAS is an acronym that stands for **Scenario/API/Simulator** which are 3 main pillars to build readable and maintenable acceptance tests for .Net Core applications. A description of this concept can be found here (currently in French; coming soon in English).
+SAS is an acronym that stands for **Scenario/API/Simulator** which are 3 main pillars to build readable and maintenable acceptance tests for .Net Core applications. A description of this concept can be found [in this article](https://guillaume.techene.net/2024/08/ecrire-des-tests-avec-du-sens-les-tests-sas/) (currently in French; coming soon in English).
 
 This library aims to relieve the developers of the burden of writing boilerplate code to wirte such tests.
 
