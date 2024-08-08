@@ -6,11 +6,11 @@ This is the main package that provides all the basic tools to build the 3 compon
 
 Basically, the Scenario is an object that will contain all the business context for your test. Therefore it is quite difficult to provide technical helpers for everyone; the only interesting bit is the `BaseScenario` abstract class that will act as a marker for the API and Simulators.
 
-The API component is an object that represents an API endpoint from the tests's point of view. Under the hood, the object inherits from sas' `BaseApi` (or `LazyApi`) which in turn will use .Net's `WebApplicationFactory` in order to run the API under test in memory. [Here's an example of such an object](https://github.com/benoit-maurice/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Api/WeatherForecastApi.cs).
+The API component is an object that represents an API endpoint from the tests's point of view. Under the hood, the object inherits from sas' `BaseApi` (or `LazyApi`) which in turn will use .Net's `WebApplicationFactory` in order to run the API under test in memory. [Here's an example of such an object](https://github.com/106-Nauticraft/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Api/WeatherForecastApi.cs).
 
-Finally, the Simulators are mocks/stubs to your API's infra layer. For example you might want to stub some database access or a third party's REST API communications. Again, you can find an example [here](https://github.com/benoit-maurice/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Simulators/TownLocatorSimulator.cs).
+Finally, the Simulators are mocks/stubs to your API's infra layer. For example you might want to stub some database access or a third party's REST API communications. Again, you can find an example [here](https://github.com/106-Nauticraft/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Simulators/TownLocatorSimulator.cs).
 
-A basic sample API with tests using the SAS concept and library can be found [in the samples directory of the repository](https://github.com/benoit-maurice/sas/tree/main/samples).
+A basic sample API with tests using the SAS concept and library can be found [in the samples directory of the repository](https://github.com/106-Nauticraft/sas/tree/main/samples).
 
 For a more extensive description of the whole SAS concept and a better overview with complete examples, please see this article.
 
@@ -31,7 +31,7 @@ No need to override and instantiate the Instance property anymore.
 
 # sas.simulators.http
 
-This is a package whose main goal is to provide boilerplate to stub HttpClients using simulators and your choice of mocking library. All you have to do is to have your simulator derive from the `AbstractHttpClientSimulator` base class and implement the `IDeferHttpRequestHandling` interface. You can find a simple example in the [sas.simulators.http.tests test project](https://github.com/benoit-maurice/sas/blob/main/src/sas.simulators.http.tests/HttpMessageInterceptionHandlerShould.cs).
+This is a package whose main goal is to provide boilerplate to stub HttpClients using simulators and your choice of mocking library. All you have to do is to have your simulator derive from the `AbstractHttpClientSimulator` base class and implement the `IDeferHttpRequestHandling` interface. You can find a simple example in the [sas.simulators.http.tests test project](https://github.com/106-Nauticraft/sas/blob/main/src/sas.simulators.http.tests/HttpMessageInterceptionHandlerShould.cs).
 
 This is mostly to be "mocking library or framework" agnostic and avoid locking users into depending from NSubstitute.
 
@@ -52,7 +52,7 @@ public class MyHttpClientSimulator : BaseHttpClientSimulator<MyHttpClient>
 }
 ```
 
-A more "real-world" example can be found [here](https://github.com/benoit-maurice/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Simulators/OpenMeteoHttpClientSimulator.cs).
+A more "real-world" example can be found [here](https://github.com/106-Nauticraft/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/Simulators/OpenMeteoHttpClientSimulator.cs).
 
 # sas.simulators.nunit
 
@@ -77,7 +77,7 @@ var response = MyApi.DoStuffWhileServiceIsDown();
 Check.That(response).HasStatus(HttpStatusCode.ServiceUnavailable);
 ```
 
-An example can be found [here](https://github.com/benoit-maurice/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/WeatherForecastApiShould.cs#L26).
+An example can be found [here](https://github.com/106-Nauticraft/sas/blob/main/samples/sample.api.tests.xunit/GetWeatherForecasts/WeatherForecastApiShould.cs#L26).
 
 # sas.configurations.azure
 
