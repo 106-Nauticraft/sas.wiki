@@ -12,7 +12,7 @@ Finally, the Simulators are mocks/stubs to your API's infra layer. For example y
 
 A basic sample API with tests using the SAS concept and library can be found [in the samples directory of the repository](https://github.com/106-Nauticraft/sas/tree/main/samples).
 
-For a more extensive description of the whole SAS concept and a better overview with complete examples, please see this article.
+For a more extensive description of the whole SAS concept and a better overview with complete examples, please see [this article](https://guillaume.techene.net/2024/08/ecrire-des-tests-avec-du-sens-les-tests-sas/) (curently in French, English to come very soon).
 
 # sas.simulators.nsubstitute
 
